@@ -22,10 +22,13 @@
 
 <script setup>
 import { RouterLink } from 'vue-router'
-import { useDark, useToggle } from '@vueuse/core'
+import { useDark } from '@vueuse/core'
 
 const isDark = useDark()
-const toggleTheme = useToggle(isDark)
+
+function toggleTheme() {
+  isDark.value = !isDark.value
+}
 </script>
 
 <style scoped>
