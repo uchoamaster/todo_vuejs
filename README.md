@@ -1,4 +1,7 @@
 # TodoVue
+<img width="1897" height="969" alt="image" src="https://github.com/user-attachments/assets/c06d4597-5cde-4c80-ba90-2b3d4b580ec4" />
+<img width="1704" height="920" alt="image" src="https://github.com/user-attachments/assets/8af4fff8-41f8-45e6-b17b-9f38fdc3e7d1" />
+
 
 Aplicacao de lista de tarefas moderna, construida com **Vue 3**, **Pinia**, **Vue Router** e **VueUse**, com suporte a tema claro/escuro e persistencia automatica no `localStorage`.
 
